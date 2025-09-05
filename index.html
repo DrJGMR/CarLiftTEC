@@ -19,5 +19,12 @@
 
   <!-- Tu sketch -->
   <script src="sketch.js"></script>
+  <script>
+  window.onload = function() {
+    const height = document.body.scrollHeight;
+    parent.postMessage({ frameHeight: height }, "*");
+  };
+</script>
 </body>
 </html>
+
